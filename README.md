@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Taimoor Khan
+#  Hi, I'm Taimoor Khan
 
 ### Prospective Computer Science Undergraduate · Peshawar, Pakistan
 
@@ -11,21 +11,21 @@
 
 ---
 
-### 🧭 About me
+###  About me
 
 I'm a self-taught prospective Computer Science undergraduate from Peshawar, Pakistan, heading into a BS in Computer Science with a longer-term interest in **Artificial Intelligence**.
 
 I learn by making things — mostly **interactive learning web apps and browser games** — using **AI-assisted development** as part of my workflow. I design the scope, structure, content and user experience; the AI helps with the implementation. Alongside this I'm strengthening my independent coding, starting with **C++, Python and SQL** fundamentals.
 
-- 🎓 Completed Intermediate (ICS) at Islamia College Peshawar — **995/1200 (82.92%)**
-- 🏫 Matriculation (Science) — **1100/1200 (91.67%)**
-- 🌱 Currently learning: **C++, Python, SQL, Three.js, Blender**
-- 🎯 Long-term focus: **Artificial Intelligence**
-- 🌐 Live portfolio: [ASCENT →](https://taimoorxkhan2008.github.io/ascent/)
+-  Completed Intermediate (ICS) at Islamia College Peshawar — **995/1200 (82.92%)**
+-  Matriculation (Science) — **1100/1200 (91.67%)**
+-  Currently learning: **C++, Python, SQL, Three.js, Blender**
+-  Long-term focus: **Artificial Intelligence**
+-  Live portfolio: [ASCENT →](https://taimoorxkhan2008.github.io/ascent/)
 
 ---
 
-### 🛠️ When I code, I rely on
+###  When I code, I rely on
 
 <p align="left">
 
@@ -60,19 +60,19 @@ I learn by making things — mostly **interactive learning web apps and browser 
 
 ---
 
-### 🚀 Featured projects
+###  Featured projects
 
 | Project | What it is | Tech |
 |---|---|---|
-| 🚆 **[Rail Rush](https://taimoorxkhan2008.github.io/rail-rush/)** | A 3D endless-runner browser game — dodge trains on a railway while the Peasant chases you | Three.js · Blender · Mixamo · JavaScript |
-| 📘 **[SAT Study Hub](https://taimoorxkhan2008.github.io/sat-study/)** | Complete Digital SAT prep — 29 topics, 967 verified questions, typeset formulas | HTML · CSS · JS · KaTeX |
-| 🧗 **[ASCENT](https://taimoorxkhan2008.github.io/ascent/)** | Gamified entry-test prep for NUST NET, NTS NAT, HEC USAT and SAT — 1,277 questions | HTML · CSS · JavaScript |
-| 🗃️ **[Manifest MySQL](https://github.com/taimoorxkhan2008/manifest-mysql)** | Interactive MySQL learning platform — 86 topics with a live in-browser SQL playground | HTML · CSS · JS · sql.js |
-| 💻 **[C-Zero-to-Pro](https://github.com/taimoorxkhan2008/c-zero-to-pro)** | 60-chapter C++ learning journey with runnable code, quizzes and Bronze/Silver/Gold challenges | HTML · CSS · JavaScript |
+|  **[Rail Rush](https://taimoorxkhan2008.github.io/rail-rush/)** | A 3D endless-runner browser game — dodge trains on a railway while the Peasant chases you | Three.js · Blender · Mixamo · JavaScript |
+|  **[SAT Study Hub](https://taimoorxkhan2008.github.io/sat-study/)** | Complete Digital SAT prep — 29 topics, 967 verified questions, typeset formulas | HTML · CSS · JS · KaTeX |
+|  **[ASCENT](https://taimoorxkhan2008.github.io/ascent/)** | Gamified entry-test prep for NUST NET, NTS NAT, HEC USAT and SAT — 1,277 questions | HTML · CSS · JavaScript |
+|  **[Manifest MySQL](https://github.com/taimoorxkhan2008/manifest-mysql)** | Interactive MySQL learning platform — 86 topics with a live in-browser SQL playground | HTML · CSS · JS · sql.js |
+|  **[C-Zero-to-Pro](https://github.com/taimoorxkhan2008/c-zero-to-pro)** | 60-chapter C++ learning journey with runnable code, quizzes and Bronze/Silver/Gold challenges | HTML · CSS · JavaScript |
 
 ---
 
-### 📊 My GitHub stats
+###  My GitHub stats
 
 <div align="center">
 
@@ -87,7 +87,7 @@ I learn by making things — mostly **interactive learning web apps and browser 
 
 ---
 
-### 🏆 Trophies
+###  Trophies
 
 <div align="center">
 
@@ -97,7 +97,7 @@ I learn by making things — mostly **interactive learning web apps and browser 
 
 ---
 
-### 🤝 Let's connect
+###  Let's connect
 
 <p align="left">
 
@@ -115,10 +115,10 @@ I learn by making things — mostly **interactive learning web apps and browser 
 
 ---
 
-> 💭 **Note:** My projects are built with AI-assisted development. I design the scope, structure, content and user experience; the AI helps with the implementation. I'm actively strengthening my independent coding — this profile grows as I grow.
+>  **Note:** My projects are built with AI-assisted development. I design the scope, structure, content and user experience; the AI helps with the implementation. I'm actively strengthening my independent coding — this profile grows as I grow.
 
 <div align="center">
 
-⭐️ _From [taimoorxkhan2008](https://github.com/taimoorxkhan2008)_
+ _From [taimoorxkhan2008](https://github.com/taimoorxkhan2008)_
 
 </div>
